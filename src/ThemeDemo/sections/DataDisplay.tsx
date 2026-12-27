@@ -270,7 +270,8 @@ export const DataDisplay = () => (
         <Specimen
             id="card"
             title="Card"
-            note="Not overridden. The header height follows the control scale and the radius is antd's own, so the only difference is that ours is a little taller in the head."
+            tokens={['Card.paddingSM']}
+            note="Card.paddingSM is pinned to 16px against antd's 12px, and the header height follows the raised control scale."
         >
             <Compare ours="controlHeight 40" stock="controlHeight 32">
                 <Cards />
@@ -300,7 +301,8 @@ export const DataDisplay = () => (
         <Specimen
             id="tooltip-popover"
             title="Tooltip and Popover"
-            note="Not overridden. Both sit on colorBgElevated and take antd's radius; in dark mode the surface differs because the theme pins its own elevated background."
+            tokens={['Tooltip.controlHeight', 'Tooltip.colorTextLightSolid']}
+            note="Tooltip keeps stock 32px controlHeight and white text across both colour modes; Popover sits on colorBgElevated and takes antd's radius."
         >
             <Compare>
                 <Overlays />

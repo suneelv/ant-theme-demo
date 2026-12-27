@@ -375,7 +375,7 @@ export const Navigation = () => (
         <Demo
             id="menu"
             title="Menu"
-            note="Rows are pinned to 40px and the glyph-to-label gap to 10px. The sub-menu panel is transparent where antd washes each expanded level 2% darker, so depth reads from indentation alone; the selected row labels itself in the deep teal, or in the tenant's own primary."
+            note="Rows are pinned to 40px, icons to 16px and the glyph-to-label gap to 8px. The sub-menu panel is transparent where antd washes each expanded level 2% darker, so depth reads from indentation alone; the selected row labels itself in the deep teal, or in the tenant's own primary."
             extra={<Used>inline side nav and the horizontal bar above this page</Used>}
         >
             <Menus />

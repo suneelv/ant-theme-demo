@@ -15,8 +15,8 @@ interface Field {
 
 const FIELDS: Field[] = [
     { key: 'primary', label: 'Primary', consumed: true },
-    { key: 'primaryFont', label: 'Primary font', consumed: true },
-    { key: 'primaryBackground', label: 'Primary background', consumed: true },
+    { key: 'primaryFont', label: 'Primary font', consumed: false },
+    { key: 'primaryBackground', label: 'Primary background', consumed: false },
     { key: 'secondaryFont', label: 'Secondary font', consumed: false },
     { key: 'secondaryBackground', label: 'Secondary background', consumed: false },
 ];

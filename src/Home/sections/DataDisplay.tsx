@@ -600,7 +600,7 @@ export const DataDisplay = () => (
         <Demo
             id="card"
             title="Card"
-            note="Not overridden. The head is a little taller than stock because its height follows the control scale."
+            note="Card.paddingSM is pinned to 16px against antd's 12px. The head is a little taller than stock because its height follows the control scale."
             extra={<Used>small cards as page panels — every card on this page is one</Used>}
         >
             <Cards />
@@ -665,7 +665,11 @@ export const DataDisplay = () => (
             <Tags />
         </Demo>
 
-        <Demo id="tooltip" title="Tooltip" note="Not overridden.">
+        <Demo
+            id="tooltip"
+            title="Tooltip"
+            note="controlHeight is pinned to 32px and colorTextLightSolid to white so dark mode keeps white tooltip text."
+        >
             <Tooltips />
         </Demo>
 

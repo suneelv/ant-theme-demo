@@ -192,8 +192,8 @@ export const Feedback = () => (
         <Specimen
             id="modal-drawer"
             title="Modal and Drawer"
-            tokens={['Modal.titleLineHeight']}
-            note="Open the modal from each column and compare the space the title takes: ours is 1.375 against antd's 1.5, which tightens the header. The footer buttons show the raised control height. Everything else — the mask, the radius, the elevated surface — is inherited."
+            tokens={['Modal.titleLineHeight', 'Drawer.lineWidthFocus', 'Drawer.paddingLG']}
+            note="Open the modal from each column and compare the space the title takes: ours is 1.375 against antd's 1.5, which tightens the header. Drawer pins paddingLG to 16 and lineWidthFocus to 4. The footer buttons show the raised control height."
         >
             <Compare ours="titleLineHeight 1.375" stock="titleLineHeight 1.5">
                 <Dialogs />
