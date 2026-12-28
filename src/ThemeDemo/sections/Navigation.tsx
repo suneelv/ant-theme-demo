@@ -69,7 +69,7 @@ const UnpinnedMenu = () => {
     return (
         <CompareTrio
             unpinned={unpinnedMenu(token)}
-            ours="itemHeight 40 · icon gap 10"
+            ours="itemHeight 40 · icon gap 8"
             middle="itemHeight 48 · icon gap 18 — controlHeightLG and controlHeightSM − fontSize"
             stock="itemHeight 40 · icon gap 10"
         >
@@ -160,8 +160,17 @@ export const Navigation = () => {
             <Specimen
                 id="menu-inline"
                 title="Menu — inline"
-                tokens={['Menu.iconMarginInlineEnd', 'Menu.itemHeight', 'Menu.itemSelectedColor', 'Menu.subMenuItemBg']}
-                note="Two of these changes are size pins and one is not. Rows are 40px and the glyph-to-label gap is 10px — both of which Ant Design would have derived as 48 and 18 from our raised scale, so the middle column is where they show. The sub-menu panel is the real difference against stock: ours is transparent where antd washes each expanded level 2% darker, so compare the block behind Users / Roles / Permissions in the left and right columns. The selected row also labels itself in the deep teal where antd uses the base."
+                tokens={[
+                    'Menu.collapsedIconSize',
+                    'Menu.iconMarginInlineEnd',
+                    'Menu.iconSize',
+                    'Menu.itemBorderRadius',
+                    'Menu.itemHeight',
+                    'Menu.itemSelectedColor',
+                    'Menu.subMenuItemBg',
+                    'Menu.subMenuItemBorderRadius',
+                ]}
+                note="Rows are 40px, icons are 16px, and the glyph-to-label gap is 8px — where Ant Design would derive 48px rows and an 18px gap from our raised scale. The sub-menu panel is transparent where antd washes each expanded level 2% darker, so compare the block behind Users / Roles / Permissions in the left and right columns. The selected row also labels itself in the deep teal where antd uses the base."
             >
                 <UnpinnedMenu />
                 <Paragraph type="secondary" style={{ marginTop: token.margin, marginBottom: 0 }}>

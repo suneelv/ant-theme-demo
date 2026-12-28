@@ -323,9 +323,9 @@ export const DataEntry = () => (
             id="form-layout"
             title="Form — validation states"
             tokens={['colorError', 'colorWarning', 'colorSuccess', 'controlHeight']}
-            note="Field height, label spacing and the focus ring all come from the raised control scale, so the whole form runs taller. What to look for beyond that is the status colours: our error red is harder than antd's and the warning amber is deeper. Tab into the error field in each column — our focus ring is 4px at 0.66 alpha against antd's 3px at 0.1."
+            note="Field height, label spacing and the focus ring all come from the raised control scale, so the whole form runs taller. What to look for beyond that is the status colours: our error red is harder than antd's and the warning amber is deeper. Tab into the error field in each column — our focus ring is 2px at 0.66 alpha against antd's 3px at 0.1."
         >
-            <Compare ours="controlHeight 40 · lineWidthFocus 4" stock="controlHeight 32 · lineWidthFocus 3">
+            <Compare ours="controlHeight 40 · lineWidthFocus 2" stock="controlHeight 32 · lineWidthFocus 3">
                 <ValidationForm />
             </Compare>
         </Specimen>
@@ -351,8 +351,8 @@ export const DataEntry = () => (
         <Specimen
             id="inputs"
             title="Input, Select and the pickers"
-            tokens={['controlHeight']}
-            note="Nothing here is overridden — this is the raised control scale on everything built out of the input box. What to look for is the multi-select: its tags size off controlHeight, so they grow with the field rather than staying put."
+            tokens={['controlHeight', 'Select.multipleItemHeight']}
+            note="The fields take the raised 40px control scale, while Select.multipleItemHeight pins multi-select tags to 24px so tags stay compact inside the taller box."
         >
             <Compare ours="controlHeight 40" stock="controlHeight 32">
                 <Controls />

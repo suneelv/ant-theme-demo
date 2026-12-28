@@ -725,7 +725,7 @@ export const DataEntry = () => (
         <Demo
             id="cascader"
             title="Cascader"
-            note="Also built on Select. Its tags size off multipleItemHeight, which follows the control scale rather than a pin."
+            note="Also built on Select. Its tags size off Select.multipleItemHeight, which the theme pins to 24px."
         >
             <Cascaders />
         </Demo>
@@ -793,7 +793,7 @@ export const DataEntry = () => (
         <Demo
             id="select"
             title="Select"
-            note="Not overridden beyond the control scale. The tags in multiple mode size off controlHeight, so they grow with the field rather than staying put."
+            note="Select.multipleItemHeight is pinned to 24px so tags in multiple mode stay compact inside the 40px field."
             extra={<Used>single and multiple, with maxTagCount responsive</Used>}
         >
             <Selects />
@@ -819,7 +819,7 @@ export const DataEntry = () => (
         <Demo
             id="form"
             title="Form"
-            note="Field height, label spacing and the focus ring all come from the raised control scale. The focus ring is the loud one: 4px at 0.66 alpha against antd's 3px at 0.1. Status colours are the design export's — a harder error red and a deeper warning amber."
+            note="Field height, label spacing and the focus ring all come from the raised control scale. The focus ring sits at 2px with 0.66 alpha against antd's 3px at 0.1. Status colours are the design export's — a harder error red and a deeper warning amber."
             extra={<Used>vertical layout with rules, inline layout for filter bars</Used>}
         >
             <Forms />

@@ -478,7 +478,7 @@ export const Feedback = () => (
         <Demo
             id="drawer"
             title="Drawer"
-            note="Not overridden; it inherits the surface and text tokens. Every drawer here opens over the page, the way it does in the app."
+            note="paddingLG is pinned to 16px and lineWidthFocus to 4px. Every drawer here opens over the page, the way it does in the app."
             extra={<Used>right placement, large size, with a footer</Used>}
         >
             <Drawers />

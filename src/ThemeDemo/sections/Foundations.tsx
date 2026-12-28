@@ -488,9 +488,9 @@ export const Foundations = () => {
                     id="focus-ring"
                     title="Tab through these"
                     tokens={['lineWidthFocus', 'controlOutline', 'colorErrorOutline', 'colorWarningOutline']}
-                    note="Click into the first field in each column and tab along. What to look for is the weight of the ring: ours is 4px at 0.66 alpha, a solid band in the brand teal, where antd draws 3px at roughly 0.1 in blue — barely a glow. The error and warning fields carry the same treatment in their own hue."
+                    note="Click into the first field in each column and tab along. What to look for is the colour and opacity of the ring: ours is 2px at 0.66 alpha, a crisp band in the brand teal, where antd draws 3px at roughly 0.1 in blue — barely a glow. The error and warning fields carry the same treatment in their own hue."
                 >
-                    <Compare ours="4px at 0.66 alpha, teal" stock="3px at ~0.1 alpha, blue">
+                    <Compare ours="2px at 0.66 alpha, teal" stock="3px at ~0.1 alpha, blue">
                         <FocusRing />
                     </Compare>
                 </Specimen>
